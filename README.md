@@ -13,10 +13,12 @@ My interests span design, technology, and problem-solving.
 
 Crafted exclusively for MacOS 💻
 
+
 ### 🌱 Currently
 - Learning and growing every day
 - Exploring design and technology
 - Building creative projects
+
 
 ### 💡 Interests
 - User Experience (UX)
@@ -24,8 +26,10 @@ Crafted exclusively for MacOS 💻
 - Technology & Innovation
 - Creative Problem Solving
 
+
 ### 📫 Connect
 Feel free to explore my repositories and follow my journey!
+
 
 ### 🐍 My Contributions
 
