@@ -40,6 +40,8 @@ Feel free to explore my repositories and follow my journey!
 </picture>
 
 <br>
+<hr>
+
 *"Stay curious, keep creating."*
 
 
