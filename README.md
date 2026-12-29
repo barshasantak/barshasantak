@@ -11,7 +11,7 @@ My interests span design, technology, and problem-solving.
  
 [https://barshasantak.github.io/macapps/](https://barshasantak.github.io/macapps/)
 
-Crafted exclusively for MacOS 💻
+Engineered natively for macOS from the ground up 💻
 
 
 ### 🌱 Currently
